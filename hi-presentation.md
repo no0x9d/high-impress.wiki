@@ -1,0 +1,69 @@
+# the root of all ~~evil~~ impressive
+
+This is root for every high-impress presentation. Just add a `<hi-presentation>` element to your html and let the magic happen.
+
+## controlls
+
+<dl>
+    <dt>Move by mouse click</dt>
+        <dd>click on a step which is currently not the active step to trigger a move to it</dd>    
+    <dt>next substep</dt>
+        <dd><kbd>Space</kbd> or <kbd>&rarr;</kbd> will show the next substep or goes to the next step if no more substeps are found</dd>
+    <dt>next step</dt>
+        <dd><kbd>&darr;</kbd>, <kbd>&#8633;</kbd> or <kbd>Page down</kbd> goes to the next step ignoring potential substeps</dd>  
+    <dt>previous step</dt>
+        <dd><kbd>&uarr;</kbd>, <kbd>&larr;</kbd> or <kbd>Page up</kbd> goes to the previous step</dd>  
+    <dt>B-key</dt>
+        <dd><kbd>B</kbd> toggles the display to be black.</dd>   
+</dl>
+
+## attributes
+<dl>
+    <dt>width (default:1024)</dt>
+        <dd>sets the width high-impress should assume for all step of the presentation</dd>
+    <dt>height (default: 768)</dt>
+        <dd>sets the height high-impress should assume for all step of the presentation</dd>
+    <dt>maxScale (default:1)</dt>
+        <dd>set the maximum scale high-impress should use when upscaling steps, if the browser viewport is bigger then the given width and height</dd>
+    <dt>minScale (default: 0)</dt>
+        <dd>set the minimum scale high-impress should use when upscaling steps, if the browser viewport is bigger then the given width and height</dd>
+    <dt>perspective (default: 1000)</dt>
+        <dd>CSS3 perspective used for transformations</dd>
+    <dt>transitionDuration (default: 1000)</dt>
+        <dd>Duration of the animation between steps in ms</dd>
+    <dt>autoPosition (default: false)</dt>
+        <dd></dd>
+    <dt>autoMargin (default: 0)</dt>
+        <dd></dd>
+</dl>
+
+
+## javascript API
+<dl>
+    <dt>nextStep()</dt>
+        <dd>triggers the presentation to move to the next step</dd>
+    <dt>nextSubstep()</dt>
+        <dd>goes to the next substep. If there are no more substeps to show nextStep is called</dd>
+    <dt>prevStep()</dt>
+        <dd>triggers the presentation to move to the previouse step</dd>
+    <dt>goto(step, duration)</dt>
+        <dd>goes directly to the specified step. step can be the index for the next step in the list of all steps or a string with a id.</dd>
+    <dt>setSteps(steps)</dt>
+        <dd>modifies the current list of steps.
+        <br>Triggers a autoposition but no goto.</dd>
+    <dt>activeStep (read-only property)</dt>
+        <dd>the hi-step element which is currently active</dd>
+    <dt>numSteps (read-only property)</dt>
+        <dd>the number of steps in the presentation</dd>
+</dl>
+
+## javascript events
+
+<dl>
+    <dt>hi-presentation:dom-ready</dt>
+        <dd>is triggered when the api of the presentation and all steps is available</dd>
+    <dt>leave</dt>
+        <dd>is triggered from the step that is left, but bubbles up</dd>
+    <dt>enter</dt>
+        <dd>is triggered from the step that is entered, but bubbles up</dd>
+</dl>
