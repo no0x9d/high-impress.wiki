@@ -2,7 +2,7 @@
 
 
 ## Get a template with batteries included (recommend)
-There are two ways to get you going with high-impress presentations. For new standalone presentation I recommend to use my [high-impress-starter](https://github.com/no0x9d/high-impress-starter) template which includes every dependency you need and also ready to go presentation template and additional samples and styles.
+There are two ways to get you going with high-impress presentations. For new standalone presentation I recommend to use my [high-impress-starter](https://github.com/no0x9d/high-impress-starter) template which includes every dependency you need and also includes a ready-to-go presentation template, additional samples and styles.
 
 It is a git repository, so you can simply clone it from your command line with
 ```
