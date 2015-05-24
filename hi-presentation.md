@@ -40,14 +40,18 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
 
 ## javascript API
 <dl>
-    <dt>nextStep()</dt>
-        <dd>triggers the presentation to move to the next step</dd>
-    <dt>nextSubstep()</dt>
-        <dd>goes to the next substep. If there are no more substeps to show nextStep is called</dd>
-    <dt>prevStep()</dt>
-        <dd>triggers the presentation to move to the previouse step</dd>
-    <dt>goto(step, duration)</dt>
-        <dd>goes directly to the specified step. step can be the index for the next step in the list of all steps or a string with a id.</dd>
+    <dt>nextStep([duration])</dt>
+        <dd>triggers the presentation to move to the next step.
+        <br>Takes an optional duration for the transition in ms</dd>
+    <dt>nextSubstep([duration])</dt>
+        <dd>goes to the next substep. If there are no more substeps to show nextStep is called
+        <br>Takes an optional duration for the transition in ms</dd>
+    <dt>prevStep([duration])</dt>
+        <dd>triggers the presentation to move to the previouse step
+        <br>Takes an optional duration for the transition in ms</dd>
+    <dt>goto(step [, duration])</dt>
+        <dd>goes directly to the specified step. step can be the index for the next step in the list of all steps or a string with a id.
+        <br>Takes an optional duration for the transition in ms</dd>
     <dt>setSteps(steps)</dt>
         <dd>modifies the current list of steps.
         <br>Triggers a autoposition but no goto.</dd>
