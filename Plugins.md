@@ -3,7 +3,7 @@ Functionality which does not need to be in the core of high-impress is available
 This plugin enables you to write your presentation steps in markdown.
 
 To use it, import the hi-markdown.html from the plugin directory after you imported high-impress.
-```
+```html
 <link rel="import" href="bower_components/high-impress/high-impress.html">
 <link rel="import" href="bower_components/high-impress/plugins/hi-markdown.html">
 ```
