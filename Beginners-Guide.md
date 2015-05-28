@@ -69,7 +69,7 @@ Now annotate every `<hi-step>` with the `data-markdown` attribute, but remember 
 </hi-presentation>
 ```
 
-**Please note:** It is possible to do an entire presentation in markdown, but because of the nature of the markdown language styling and positioning of elements is quite difficult. I recommend this only for textual slides with a good default stylesheet. Position and sizing of images can be archived with inline HTML. 
+**Please note:** It is possible to do an entire presentation in markdown, but because of the nature of the markdown language styling and positioning of elements is quite difficult. I recommend this only for textual slides with a good default stylesheet. Position and sizing of images can be archived with my custom markdown extension mentioned at [hi-markdown](https://github.com/no0x9d/high-impress/wiki/Plugins#hi-markdown). 
 Class based functionality like substeps is not possible with pure markdown at the moment.
 
 ## The Presentation (now in 3D)
