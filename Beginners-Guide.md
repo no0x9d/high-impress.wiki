@@ -40,6 +40,7 @@ Inside of `<hi-step>` elements can be any HTML structure of your liking. The sty
 I challange you to build your very own presentation template, but until then the [high-impress-starter][high-impress-starter] project should give you an starting point for you.
 
 ## Quick'n dirty (markdown slides)
+> **Info:** Please read the section about [hi-markdown](https://github.com/no0x9d/high-impress/wiki/Plugins#hi-markdown) on the [[Plugins wiki page|Plugins]] for more information on how to use markdown in your Slides.
 
 If you need some quick slides for a spontaneous meeting or you brainstorm for you final presentation, the fastest way to do some textual slides is with markdown.
 
