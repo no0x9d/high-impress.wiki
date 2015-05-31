@@ -23,6 +23,11 @@ The code for a minimal HTML page, which creates a presentation with just a singl
 <html>
 <head>
     <meta charset="UTF-8">
+    <!-- the next two scripts are for compatibility reasons only, 
+         because firefox doesn't have html imports-->
+    <script src="bower_components/webcomponentsjs/webcomponents-lite.min.js"></script>
+    <script src="bower_components/high-impress/libs/helper.js"></script>
+    
     <link rel="import" href="bower_components/high-impress/high-impress.html">
 </head>
 <body>

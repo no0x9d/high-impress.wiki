@@ -23,19 +23,20 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
         <dd>sets the width high-impress should assume for all step of the presentation</dd>
     <dt>height (default: 768)</dt>
         <dd>sets the height high-impress should assume for all step of the presentation</dd>
-    <dt>maxScale (default:1)</dt>
+    <dt>max-scale (default:1)</dt>
         <dd>set the maximum scale high-impress should use when upscaling steps, if the browser viewport is bigger then the given width and height</dd>
-    <dt>minScale (default: 0)</dt>
+    <dt>min-scale (default: 0)</dt>
         <dd>set the minimum scale high-impress should use when upscaling steps, if the browser viewport is bigger then the given width and height</dd>
     <dt>perspective (default: 1000)</dt>
         <dd>CSS3 perspective used for transformations</dd>
-    <dt>transitionDuration (default: 1000)</dt>
+    <dt>transition-duration (default: 1000)</dt>
         <dd>Duration of the animation between steps in ms</dd>
-    <dt>autoPosition (default: false)</dt>
+    <dt>auto-position (default: false)</dt>
         <dd></dd>
-    <dt>autoMargin (default: 0)</dt>
+    <dt>auto-margin (default: 0)</dt>
         <dd></dd>
 </dl>
+> Every property can be found from javascript under a camelCased name instead of dashes.
 
 
 ## javascript API
@@ -55,10 +56,16 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
     <dt>setSteps(steps)</dt>
         <dd>modifies the current list of steps.
         <br>Triggers a autoposition but no goto.</dd>
-    <dt>activeStep (read-only property)</dt>
+    <dt>steps [read-only property]</dt>
+        <dd>array of step elements in the presentation</dd>
+    <dt>numberOfSteps [read-only property]</dt>
+        <dd>the number of elemtents in the steps array</dd>
+    <dt>activeStep [read-only property]</dt>
         <dd>the hi-step element which is currently active</dd>
-    <dt>numSteps (read-only property)</dt>
-        <dd>the number of steps in the presentation</dd>
+    <dt>activeIndex [read-only property]</dt>
+        <dd>the index of the active step in the steps array (zero based)</dd>
+    <dt>activeNumber [read-only property]</dt>
+        <dd>natural number of the current active step. Equals to activeIndex + 1 </dd>
 </dl>
 
 ## javascript events

@@ -27,23 +27,23 @@ Additionaly you can group substeps, so that they are processed at the same time 
         <dd></dd>
     <dt>z (default:0)</dt>
         <dd></dd>
-    <dt>rotateX (default: 0)</dt>
+    <dt>rotate-x (default: 0)</dt>
         <dd></dd>
-    <dt>rotateY (default: 0)</dt>
+    <dt>rotate-y (default: 0)</dt>
         <dd></dd>
-    <dt>rotateZ (default: 0)</dt>
+    <dt>rotate-z (default: 0)</dt>
         <dd></dd>
     <dt>rotate (default: 0)</dt>
         <dd>alias for <code>rotateZ</code></dd>
     <dt>scale (default: 1)</dt>
         <dd></dd>
-    <dt>autoPosition (default: false)</dt>
+    <dt>auto-position (default: false)</dt>
         <dd></dd>
-    <dt>autoMargin (default: 0)</dt>
+    <dt>auto-margin (default: 0)</dt>
         <dd></dd>
-    <dt>nextStep(default: undefined)</dt>
+    <dt>next-step(default: undefined)</dt>
         <dd></dd>
-    <dt>prevStep (default: undefined)</dt>
+    <dt>prev-step (default: undefined)</dt>
         <dd></dd>
 </dl>
 
@@ -61,8 +61,6 @@ Additionaly you can group substeps, so that they are processed at the same time 
 ## javascript events
 
 <dl>
-    <dt>high-impress:stepInitialized</dt>
-        <dd>is triggered when the api of the step is available</dd>
     <dt>leave</dt>
         <dd>is triggered when the step is left</dd>
     <dt>enter</dt>
