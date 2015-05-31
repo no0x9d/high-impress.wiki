@@ -72,6 +72,15 @@ Now annotate every `<hi-step>` with the `data-markdown` attribute, but remember 
 **Please note:** It is possible to do an entire presentation in markdown, but because of the nature of the markdown language styling and positioning of elements is quite difficult. I recommend this only for textual slides with a good default stylesheet. Position and sizing of images can be archived with my custom markdown extension mentioned at [hi-markdown](https://github.com/no0x9d/high-impress/wiki/Plugins#hi-markdown). 
 Class based functionality like substeps is not possible with pure markdown at the moment.
 
-## The Presentation (now in 3D)
+## The Presentation! (now in 3D)
+
+While simple, slide-based presentation are well supported, the main use case is to build presentations that utilize all translate, rotate and scale functionality that high-impress has to offer, to create some outstanding pieces.
+ 
+Every `hi-step`can be positioned anywhere on the presentation pane with setting it's attributes.
+
+* **x, y, z** - sets the *center* of the `hi-step` to the specified coordinates. In the Browser the x-axis goes from left to right, the y-axis goes from top to bottom and the z-axis goes from back to front
+* **rotate-x, rotate-y, rotate-z (aka rotate)** - rotates the `hi-step` around the chosen axis with values specified in degree. If you are just using 2D rotations, you can simply use the `rotate` attribute.
+* **scale** - sets the size of the `hi-step` with 1 as default
+ 
 
 [high-impress-starter]: https://github.com/no0x9d/high-impress-starter
