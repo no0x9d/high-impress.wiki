@@ -14,10 +14,10 @@ I assume you have taken all steps described in [Getting started](), so you have:
 
 Building 2D slide based presentation is totaly possible and supported by **high-impress**.
  
-Set the width and height for your presentation, use the auto-position feature of **high-impress** with `autoPosition` and set the margin between your steps with `autoMargin`. 
+Set the width and height for your presentation, use the auto-position feature of **high-impress** with `auto-position` and set the margin between your steps with `auto-margin`. 
 
 ```html
-<hi-presentation width ="1280" height="720" autoPosition autoMargin="50">
+<hi-presentation width ="1280" height="720" auto-position auto-margin="50">
 </hi-presentation>
 ```
 
@@ -26,7 +26,7 @@ Set the width and height for your presentation, use the auto-position feature of
 **high-impress** now takes care to position all your steps which have the default position of 0 for x and y and you can start adding steps by adding `<hi-step>` elements inside your presentation.
 
 ```html
-<hi-presentation width ="1280" height="720" autoPosition autoMargin="50">
+<hi-presentation width ="1280" height="720" auto-position auto-margin="50">
     <hi-step id="hello" class="slide">
         <h1>Hello World<h2>
     </hi-step>
@@ -44,12 +44,12 @@ I challange you to build your very own presentation template, but until then the
 
 If you need some quick slides for a spontaneous meeting or you brainstorm for you final presentation, the fastest way to do some textual slides is with markdown.
 
-Set the width and height for your presentation and - to speed everything up - use the auto-position feature of **high-impress** with `autoPosition` and set the margin between your steps with `autoMargin`.
+Set the width and height for your presentation and - to speed everything up - use the auto-position feature of **high-impress** with `auto-position` and set the margin between your steps with `auto-margin`.
 
 Now annotate every `<hi-step>` with the `data-markdown` attribute, but remember to not indent your markdown text, because the parser will treat indented text as unformatted code blocks.
 
 ```html
-<hi-presentation width="1280" height="720" autoPosition autoMargin="50">
+<hi-presentation width="1280" height="720" auto-position auto-margin="50">
   <hi-step data-markdown>
 # Rules of the fightclub
 ## fast and simple
