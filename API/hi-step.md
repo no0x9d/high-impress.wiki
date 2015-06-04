@@ -55,7 +55,13 @@ Additionaly you can group substeps, so that they are processed at the same time 
     <dt>on(event, callback [, capture])</dt>
         <dd>Shortcut for addEventListener</dd>   
     <dt>off(event, callback [, capture])</dt>
-        <dd>Shortcut for removeEventListener</dd>   
+        <dd>Shortcut for removeEventListener</dd>
+    <dt>onEnter (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:enter', callback, capture)</dd>
+    <dt>onEntering (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:entering', callback, capture)</dd>
+    <dt>onLeave (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:leave', callback, capture)</dd>
 </dl>
 
 ## javascript events
@@ -65,4 +71,6 @@ Additionaly you can group substeps, so that they are processed at the same time 
         <dd>is triggered when the step is left</dd>
     <dt>enter</dt>
         <dd>is triggered when the step is entered</dd>
+    <dt>entering</dt>
+        <dd>is triggered when the transition animation to this step starts</dd>
 </dl>

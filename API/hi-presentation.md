@@ -53,6 +53,14 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
     <dt>goto(step [, duration])</dt>
         <dd>goes directly to the specified step. step can be the index for the next step in the list of all steps or a string with a id.
         <br>Takes an optional duration for the transition in ms</dd>
+    <dt>on (event, callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener(event, callback, capture)</dd>
+    <dt>onEnter (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:enter', callback, capture)</dd>
+    <dt>onEntering (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:entering', callback, capture)</dd>
+    <dt>onLeave (callback [, capture])</dt>
+        <dd>a shortcut to this.addEventListener('hi:leave', callback, capture)</dd>
     <dt>setSteps(steps)</dt>
         <dd>modifies the current list of steps.
         <br>Triggers a autoposition but no goto.</dd>
@@ -71,10 +79,12 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
 ## javascript events
 
 <dl>
-    <dt>hi-presentation:dom-ready</dt>
+    <dt>hi:ready</dt>
         <dd>is triggered when the api of the presentation and all steps is available</dd>
-    <dt>leave</dt>
+    <dt>hi:leave</dt>
         <dd>is triggered from the step that is left, but bubbles up</dd>
-    <dt>enter</dt>
+    <dt>hi:enter</dt>
         <dd>is triggered from the step that is entered, but bubbles up</dd>
+    <dt>hi:entering</dt>
+        <dd>is triggered from the step that is entered when the transition animation starts, but bubbles up</dd>
 </dl>
