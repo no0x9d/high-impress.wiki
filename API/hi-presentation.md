@@ -6,15 +6,17 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
 
 <dl>
     <dt>Move by mouse click</dt>
-        <dd>click on a step which is currently not the active step to trigger a move to it</dd>    
+        <dd>click on a step which is currently not the active step to trigger a move to it.</dd>
     <dt>next substep</dt>
-        <dd><kbd>Space</kbd> or <kbd>&rarr;</kbd> will show the next substep or goes to the next step if no more substeps are found</dd>
+        <dd><kbd>Space</kbd> or <kbd>&rarr;</kbd> will show the next substep or goes to the next step if no more substeps are found.</dd>
     <dt>next step</dt>
-        <dd><kbd>&darr;</kbd>, <kbd>&#8633;</kbd> or <kbd>Page down</kbd> goes to the next step ignoring potential substeps</dd>  
+        <dd><kbd>&darr;</kbd>, <kbd>&#8633;</kbd> or <kbd>Page down</kbd> goes to the next step ignoring potential substeps.</dd>
     <dt>previous step</dt>
-        <dd><kbd>&uarr;</kbd>, <kbd>&larr;</kbd> or <kbd>Page up</kbd> goes to the previous step</dd>  
+        <dd><kbd>&uarr;</kbd>, <kbd>&larr;</kbd> or <kbd>Page up</kbd> goes to the previous step.</dd>
     <dt>B-key</dt>
-        <dd><kbd>B</kbd> toggles the display to be black.</dd>   
+        <dd><kbd>B</kbd> toggles the display to be black.</dd>
+    <dt>reset substeps</dt>
+        <dd><kbd>R</kbd> resets all substeps on the currently active step.</dd>
 </dl>
 
 ## attributes
@@ -87,4 +89,7 @@ This is root for every high-impress presentation. Just add a `<hi-presentation>`
         <dd>is triggered from the step that is entered, but bubbles up</dd>
     <dt>hi:entering</dt>
         <dd>is triggered from the step that is entered when the transition animation starts, but bubbles up</dd>
+    <dt>hi:substepChanged</dt>
+        <dd>is triggered form the currently active step, when the state of substeps changes. Event details contains a list of
+        old and new aktive substeps under <code>oldSubsteps</code> respectively <code>newSubsteps</code>.</dd>
 </dl>

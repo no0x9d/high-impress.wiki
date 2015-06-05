@@ -51,7 +51,9 @@ Additionaly you can group substeps, so that they are processed at the same time 
 ## javascript API
 <dl>
     <dt>nextSubstep()</dt>
-        <dd>returns true if a next substep is available, otherwise returns false.</dd>    
+        <dd>returns true if a next substep is available, otherwise returns false.</dd>
+    <dt>initSubsteps()</dt>
+        <dd>resets all substeps on this step to the 'future' state.</dd>
     <dt>on(event, callback [, capture])</dt>
         <dd>Shortcut for addEventListener</dd>   
     <dt>off(event, callback [, capture])</dt>
@@ -67,10 +69,15 @@ Additionaly you can group substeps, so that they are processed at the same time 
 ## javascript events
 
 <dl>
-    <dt>leave</dt>
+    <dt>hi:leave</dt>
         <dd>is triggered when the step is left</dd>
-    <dt>enter</dt>
+    <dt>hi:enter</dt>
         <dd>is triggered when the step is entered</dd>
-    <dt>entering</dt>
+    <dt>hi:entering</dt>
         <dd>is triggered when the transition animation to this step starts</dd>
+    <dt>hi:entering</dt>
+        <dd>is triggered when the transition animation to this step starts</dd>
+    <dt>hi:substepChanged</dt>
+        <dd>is triggered when the state of substeps on this step changes. Event details contains a list of
+        old and new aktive substeps under <code>oldSubsteps</code> respectively <code>newSubsteps</code>.</dd>
 </dl>
